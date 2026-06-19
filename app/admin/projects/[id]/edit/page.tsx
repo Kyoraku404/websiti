@@ -1,0 +1,1 @@
+import { ProjectForm } from "@/components/project-form"; export default async function Page({params}:{params:Promise<{id:string}>}){const {id}=await params;return <div className="mx-auto max-w-4xl"><h1 className="text-3xl font-black">Edit project</h1><ProjectForm projectId={id}/></div>}

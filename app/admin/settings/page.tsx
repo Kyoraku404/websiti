@@ -1,0 +1,2 @@
+import { Card } from "@/components/ui";
+export default function Page(){return <div><h1 className="text-3xl font-black">Platform settings</h1><Card className="mt-8 p-7"><p className="font-bold">Protected configuration</p><p className="mt-2 text-sm leading-6 text-slate-500">Application settings and feature flags are stored in Firestore. Security rules restrict writes to SUPER_ADMIN accounts; operational changes should be made through an audited callable function before production launch.</p></Card></div>}
