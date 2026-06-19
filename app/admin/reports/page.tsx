@@ -1,0 +1,1 @@
+import { AdminCollection } from "@/components/admin-table"; export default function Page(){return <div><h1 className="mb-8 text-3xl font-black">Reports</h1><AdminCollection collectionName="reports" columns={[{key:"id",label:"REPORT"},{key:"reporterId",label:"REPORTER"},{key:"reason",label:"REASON"},{key:"status",label:"STATUS"}]}/></div>}
