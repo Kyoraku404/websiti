@@ -1,0 +1,1 @@
+import { AdminCollection } from "@/components/admin-table"; export default function Page(){return <div><h1 className="mb-8 text-3xl font-black">Level rules</h1><AdminCollection collectionName="level_rules" columns={[{key:"level",label:"LEVEL"},{key:"requiredXp",label:"REQUIRED XP"},{key:"title",label:"TITLE"},{key:"description",label:"DESCRIPTION"}]}/></div>}

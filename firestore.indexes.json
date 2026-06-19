@@ -1,0 +1,9 @@
+{
+  "indexes": [
+    {"collectionGroup":"projects","queryScope":"COLLECTION","fields":[{"fieldPath":"isActive","order":"ASCENDING"},{"fieldPath":"orderIndex","order":"ASCENDING"}]},
+    {"collectionGroup":"submissions","queryScope":"COLLECTION","fields":[{"fieldPath":"userId","order":"ASCENDING"},{"fieldPath":"submittedAt","order":"DESCENDING"}]},
+    {"collectionGroup":"notifications","queryScope":"COLLECTION","fields":[{"fieldPath":"userId","order":"ASCENDING"},{"fieldPath":"createdAt","order":"DESCENDING"}]},
+    {"collectionGroup":"users","queryScope":"COLLECTION","fields":[{"fieldPath":"status","order":"ASCENDING"},{"fieldPath":"xp","order":"DESCENDING"}]}
+  ],
+  "fieldOverrides": []
+}

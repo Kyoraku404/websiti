@@ -1,0 +1,10 @@
+rules_version = '2';
+service firebase.storage {
+  match /b/{bucket}/o {
+    function signedIn() { return request.auth != null; }
+    function admin() { return signedIn() && firestore.get(/databases/(default)/documents/users/$(request.auth.uid)).data.role in ['ADMIN','SUPER_ADMIN']; }
+    match /avatars/{uid}/{file} { allow read: if true; allow write: if signedIn() && request.auth.uid == uid && request.resource.size < 5 * 1024 * 1024 && request.resource.contentType.matches('image/.*'); }
+    match /submissions/{uid}/{submissionId}/{file} { allow read: if signedIn() && (request.auth.uid == uid || admin()); allow write: if signedIn() && request.auth.uid == uid && request.resource.size < 25 * 1024 * 1024; }
+    match /project-covers/{file} { allow read: if true; allow write: if admin(); }
+  }
+}
